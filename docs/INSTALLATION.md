@@ -1,0 +1,1 @@
+Lihat README.md untuk instalasi Windows. Ekstrak folder, instal Python 3.10+, lalu jalankan run.bat.

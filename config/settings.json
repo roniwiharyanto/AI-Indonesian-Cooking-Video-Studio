@@ -1,0 +1,12 @@
+{
+  "language": "id",
+  "video_style": "tutorial",
+  "production_method": "hybrid",
+  "voice": "female_indonesian",
+  "aspect_ratio": "9:16",
+  "target_platforms": [
+    "TikTok",
+    "Instagram Reels"
+  ],
+  "default_duration": 50
+}

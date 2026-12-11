@@ -1,0 +1,1 @@
+Buat gambar referensi per scene, generate klip pendek image-to-video di Google Flow, rekam/TTS narasi, susun di CapCut, QC, lalu publikasi.

@@ -1,0 +1,1 @@
+Alur: Buat Project > Recipe Studio > Storyboard Studio > AI Prompt Studio > Female Voice Studio > CapCut > Production Tracker > Export Project.
