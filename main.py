@@ -11,11 +11,91 @@ init_db()
 
 st.markdown("""
 <style>
-.block-container {padding-top: 1.4rem; padding-bottom: 2rem;}
-.stApp {background: #101820;}
-[data-testid="stSidebar"] {background: #17232d;}
-div[data-testid="stMetric"] {background: #1b2a35; padding: 14px; border-radius: 12px;}
-.small-muted {color:#aab7c4;font-size:0.85rem;}
+/* Modern Cooking Studio — high contrast, light theme */
+:root {
+  color-scheme: light;
+  --ink: #18231f;
+  --muted: #52635b;
+  --green: #16764a;
+  --green-dark: #105c39;
+  --cream: #f5f7f2;
+  --line: #dce5dd;
+}
+html, body, [class*="css"] { font-family: "Inter", "Segoe UI", Arial, sans-serif; }
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+  background: var(--cream) !important;
+  color: var(--ink) !important;
+}
+.block-container { padding-top: 2rem !important; padding-bottom: 3rem !important; max-width: 1450px; }
+h1, h2, h3, h4, h5, h6, p, li, label, span, div, small {
+  color: inherit;
+}
+[data-testid="stMarkdownContainer"], [data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li, [data-testid="stWidgetLabel"] p,
+[data-testid="stCaptionContainer"], .stText, .stMarkdown {
+  color: var(--ink) !important;
+}
+h1 { color: #173c2b !important; font-size: 2.15rem !important; font-weight: 800 !important; letter-spacing: -0.035em; }
+h2 { color: #1b4934 !important; font-size: 1.65rem !important; font-weight: 750 !important; }
+h3, h4 { color: #24563d !important; font-weight: 700 !important; }
+[data-testid="stCaptionContainer"] p, .small-muted { color: var(--muted) !important; }
+[data-testid="stSidebar"] {
+  background: #ffffff !important;
+  border-right: 1px solid var(--line);
+}
+[data-testid="stSidebar"] * { color: #263a30 !important; }
+[data-testid="stSidebar"] [aria-checked="true"] {
+  background: #e5f3e9 !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+  color: #52635b !important;
+}
+div[data-testid="stMetric"] {
+  background: #ffffff !important; border: 1px solid var(--line);
+  padding: 18px !important; border-radius: 16px; box-shadow: 0 2px 8px rgba(20,50,30,.04);
+}
+[data-testid="stMetricLabel"], [data-testid="stMetricValue"], [data-testid="stMetricDelta"] {
+  color: var(--ink) !important;
+}
+[data-testid="stMetricValue"] { font-weight: 800 !important; }
+.stButton > button, .stDownloadButton > button, button[kind="primary"] {
+  background: var(--green) !important; color: #ffffff !important;
+  border: 1px solid var(--green) !important; border-radius: 10px !important;
+  font-weight: 700 !important; min-height: 2.7rem;
+}
+.stButton > button:hover, .stDownloadButton > button:hover {
+  background: var(--green-dark) !important; border-color: var(--green-dark) !important;
+}
+.stButton > button *, .stDownloadButton > button * { color: #ffffff !important; }
+input, textarea, [data-baseweb="select"] > div {
+  background: #ffffff !important; color: #18231f !important;
+  border-color: #bdcdc1 !important; border-radius: 9px !important;
+}
+input::placeholder, textarea::placeholder { color: #718078 !important; opacity: 1 !important; }
+[data-testid="stExpander"] {
+  background: #ffffff !important; border: 1px solid var(--line) !important;
+  border-radius: 13px !important; overflow: hidden;
+}
+[data-testid="stExpander"] summary, [data-testid="stExpander"] summary * {
+  color: #1d4933 !important; font-weight: 700 !important;
+}
+[data-testid="stExpander"] [data-testid="stMarkdownContainer"] * { color: var(--ink) !important; }
+[data-testid="stAlert"] { border-radius: 12px !important; }
+[data-testid="stDataFrame"], [data-testid="stTable"] {
+  background: #ffffff !important; border-radius: 12px; overflow: hidden;
+}
+[data-testid="stCode"], pre, code {
+  color: #e9f5ed !important; background: #20352a !important;
+  border-radius: 10px !important;
+}
+hr { border-color: var(--line) !important; }
+a { color: #126b43 !important; font-weight: 600; }
+@media (max-width: 800px) {
+  .block-container { padding: 1rem 1rem 2rem !important; }
+  h1 { font-size: 1.7rem !important; }
+}
 </style>
 """, unsafe_allow_html=True)
 
